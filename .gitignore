@@ -1,0 +1,12 @@
+.env
+node_modules/
+.DS_Store
+temporary screenshots/
+brand_assets/header_video.mp4
+brand_assets/chocoloco_brand_guideline.png
+generate-video.mjs
+screenshot.mjs
+serve.mjs
+package.json
+package-lock.json
+CLAUDE.md
